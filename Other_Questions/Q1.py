@@ -1,0 +1,5 @@
+x=int(input("Enter a number: "))
+print(x) 
+print("Binary equivalent: ",bin(x))
+print("octal equivalent: ",oct(x))
+print("Hexadecimal equivalent: ",hex(x))

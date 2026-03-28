@@ -1,0 +1,5 @@
+str=input("Enter a String:")
+print(str.upper())
+print(str.lower())
+print(len(str))
+print(str.capitalize())

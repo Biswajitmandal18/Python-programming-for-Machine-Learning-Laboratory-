@@ -1,0 +1,12 @@
+a=int(input("Enter the number:"))
+b=float(input("Enter the Float number:"))
+c=input("Enter a String Value:")
+d=bool(input("Enter the Boolean value:"))
+e=complex(input("Enter the cpmplex value:")) 
+
+print(f"integer val:{a}\n float value:{b}\n String value:{c}\nBoolean value:{d}\nComplex Value:{e}")
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
